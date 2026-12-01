@@ -25,6 +25,10 @@
 
             automat.Wrzucmonete("2", konto2);
             automat.Wrzucmonete("abc", konto2);
+            automat.Wrzucmonete("2", konto2);
+            automat.Wrzucmonete("2", konto2);
+            automat.Wrzucmonete("2", konto2);
+            automat.Wrzucmonete("2", konto2);
 
 
 
@@ -35,7 +39,7 @@
             konto1.HistoriaWplat();
             Console.WriteLine("HISTORIA KONTA2");
             konto2.HistoriaWplat();
-
+            //nie potrafie zrobic Main zdanie 2, ze automat zwraca monete gdy nie ma na nią miejsca.
         }
     }
 }
