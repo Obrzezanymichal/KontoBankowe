@@ -8,7 +8,7 @@ namespace KontoBankowe
     {
         public static int licznikKont = 0;
 
-        
+
 
         private decimal _saldo = 0m;
         private string _numer;
@@ -46,6 +46,16 @@ namespace KontoBankowe
             {
                 Console.WriteLine("Wpłacono: " + kwota + " zł");
             }
+        }
+
+        public decimal SumaWplat()
+        {
+            decimal suma = 0m;
+            foreach (decimal kwota in _historiaWplat)
+            {
+                suma += kwota;
+            }
+            return suma;
         }
     }
 }
