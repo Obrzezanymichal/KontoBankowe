@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace KontoNaMonety
+namespace KontoBankowe
 {
     internal class KontoBankowe
     {

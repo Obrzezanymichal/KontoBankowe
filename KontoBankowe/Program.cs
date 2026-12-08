@@ -1,4 +1,4 @@
-﻿namespace KontoNaMonety
+﻿namespace KontoBankowe
 {
     internal class Program
     {

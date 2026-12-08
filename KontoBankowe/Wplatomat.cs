@@ -1,10 +1,14 @@
 ﻿using System;
 using System.Globalization;
 
-namespace KontoNaMonety
+namespace KontoBankowe
 {
-    internal class Wplatomat
+    internal class Wplatomat : Automat
     {
+        protected override string Nazwa
+        {
+            get { return "Wplatomat"; }
+        }
         private readonly decimal[] PrzyjmowaneMonety =
             { 0.5m, 1m, 2m, 5m, 0.20m, 0.10m };
 
