@@ -11,7 +11,7 @@
 
             // Tworzenie automatu do wpłat
             KontoBankowe konto1 = new KontoBankowe();
-            Automat automat = new Automat();
+            Wplatomat automat = new Wplatomat();
 
             KontoBankowe konto2 = new KontoBankowe();
             Console.WriteLine("Numer konta 1: " + konto1.Numer);
@@ -40,6 +40,7 @@
             Console.WriteLine("HISTORIA KONTA2");
             konto2.HistoriaWplat();
             //nie potrafie zrobic Main zdanie 2, ze automat zwraca monete gdy nie ma na nią miejsca.
+            //MUSZE ZROBIC ETAP 3 (teraz tlumaczony jest 4)
         }
     }
 }
